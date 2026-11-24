@@ -168,6 +168,8 @@ Secondary text, if needed: #70749F */
 @media (max-width: 500px) {
   html {
     font-size: 45%; }
+  .container {
+    margin: 0 auto; }
   .container-body-blocks {
     display: flex;
     flex-direction: column; } }
