@@ -135,6 +135,7 @@ body {
       font-weight: 700;
       color: #0d0c45; }
     .container-body-blocks-main {
+      text-decoration: none;
       text-align: center;
       background-color: white;
       box-shadow: 0 2rem 3rem rgba(0, 0, 0, 0.3);
