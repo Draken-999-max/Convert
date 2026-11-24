@@ -1,0 +1,101 @@
+@font-face {
+  font-family: "inter";
+  src: url("../fonts/inter/Inter-Regular.woff2") format("woff2");
+  font-weight: 400; }
+
+@font-face {
+  font-family: "inter";
+  src: url("../fonts/inter/Inter-Medium.woff2") format("woff2"); }
+
+@font-face {
+  font-family: "inter";
+  src: url("../fonts/inter/Inter-SemiBold.woff2") format("woff2");
+  font-weight: 600; }
+
+@font-face {
+  font-family: "inter";
+  src: url("../fonts/inter/Inter-Bold.woff2") format("woff2");
+  font-weight: 700; }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; }
+
+html {
+  font-size: 62.5%; }
+
+body {
+  padding: 1rem;
+  font-family: "Inter";
+  background-image: url(../body-img.png);
+  background-size: cover;
+  height: 100vh; }
+
+@media (max-width: 500px) {
+  html {
+    font-size: 50%; } }
+
+.container {
+  background-color: white;
+  opacity: 0.7;
+  min-height: 50rem;
+  max-width: 1000px;
+  margin: 15rem auto;
+  border-radius: 3rem;
+  overflow: hidden; }
+
+.header {
+  padding: 3rem 2rem;
+  height: 5rem;
+  display: flex;
+  border-bottom: 1.7px solid #dadada;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem; }
+  .header-logo {
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+    gap: 2rem; }
+    .header-logo-main {
+      color: #4d38d1; }
+  .header-help {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.2s;
+    border-right: 1px solid #c4c4c4;
+    padding: 1.5rem;
+    cursor: pointer;
+    height: 50%; }
+    .header-help-main {
+      width: 2em;
+      color: #4d38d1; }
+      .header-help-main:hover {
+        color: #3b16c9; }
+    .header-help-text {
+      color: #333;
+      font-size: 1.5rem; }
+  .header-light-dark-mode {
+    background-color: #dbd6fd;
+    display: flex;
+    padding: 0.5rem;
+    border-radius: 50px; }
+
+.icon {
+  height: 2rem;
+  width: 2rem;
+  padding: 0.5rem 0.8rem;
+  box-sizing: content-box;
+  border-radius: 50%;
+  cursor: pointer;
+  color: #8b83b9;
+  transition: all 0.2s; }
+  .icon:hover {
+    color: #3b16c9; }
+
+.active {
+  border-radius: 2rem;
+  background-color: #fff;
+  color: #4d38d1; }
