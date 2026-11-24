@@ -1,0 +1,31 @@
+@font-face {
+  font-family: "inter";
+  src: url("../fonts/inter/Inter-Regular.woff2") format("woff2");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "inter";
+  src: url("../fonts/inter/Inter-Medium.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "inter";
+  src: url("../fonts/inter/Inter-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "inter";
+  src: url("../fonts/inter/Inter-Bold.woff2") format("woff2");
+  font-weight: 700;
+}
+@import "base/reset";
+@import "base/global";
+@import "base/typography";
+
+@import "abstract/function";
+@import "abstract/mixins";
+@import "abstract/variables";
+
+@import "layout/container";
