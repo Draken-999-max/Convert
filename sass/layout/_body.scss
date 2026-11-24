@@ -1,0 +1,89 @@
+.container-body {
+  padding: 4rem;
+  &-first {
+    display: inline-flex;
+    align-items: center;
+    background-color: #dbd6fd;
+    padding: 0.7rem 1rem;
+    border-radius: 2rem;
+    color: #3216a8;
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+  }
+  &-header {
+    &-text {
+      font-size: 6rem;
+      color: #090227;
+      margin-bottom: 0.5rem;
+    }
+    &-slogan {
+      text-transform: capitalize;
+      font-size: 1.8rem;
+      color: #70749f;
+      margin-bottom: 7rem;
+    }
+  }
+  &-blocks {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    &-text {
+      font-size: 1.7rem;
+      font-weight: 700;
+      color: #0d0c45;
+    }
+    &-main {
+      text-align: center;
+      background-color: white;
+      box-shadow: 0 2rem 3rem rgba(0, 0, 0, 0.3);
+      padding: 4rem;
+      border-radius: 2rem;
+      transition: all 0.2s;
+      &:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 3rem 4rem rgba(0, 0, 0, 0.5);
+      }
+      &:active {
+        transform: translateY(1px);
+        box-shadow: 0 2rem 3rem rgba(0, 0, 0, 0.2);
+      }
+    }
+  }
+}
+.dot {
+  margin-right: 1rem;
+  width: 0.8rem;
+  height: 0.8rem;
+  flex-shrink: 0;
+  background-color: #3216a8;
+  border-radius: 50%;
+}
+.purple {
+  background: linear-gradient(to left, #4b20d8, #7926e8);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.body-icon {
+  color: #4d38d1;
+  width: 5rem;
+  height: 5rem;
+  margin-bottom: 1rem;
+}
+
+/* Default: #4D38D1
+Hover: #3216A8
+Icon background: #F1F0FF
+Primary text: #0D0C45 (deep navy)
+Hover text: #3216A8 (dark purple)
+Secondary text, if needed: #70749F */
+@media (max-width: 500px) {
+  html {
+    font-size: 45%;
+  }
+  .container-body-blocks {
+    display: flex;
+    flex-direction: column;
+  }
+}
