@@ -108,10 +108,19 @@ body {
     font-weight: 700;
     font-size: 1.2rem;
     margin-bottom: 2rem; }
+    .container-body-first-1 {
+      padding: 0.7rem 1rem; }
+    .container-body-first-2 {
+      padding: 0.7rem 2rem;
+      margin-bottom: 0;
+      font-size: 1.4rem; }
   .container-body-header-text {
     font-size: 6rem;
     color: #090227;
     margin-bottom: 0.5rem; }
+    .container-body-header-text-2 {
+      font-size: 5rem;
+      margin-bottom: 0.9rem; }
   .container-body-header-slogan {
     text-transform: capitalize;
     font-size: 1.8rem;
@@ -129,9 +138,10 @@ body {
       text-align: center;
       background-color: white;
       box-shadow: 0 2rem 3rem rgba(0, 0, 0, 0.3);
-      padding: 4rem;
       border-radius: 2rem;
       transition: all 0.2s; }
+      .container-body-blocks-main-1 {
+        padding: 4rem; }
       .container-body-blocks-main:hover {
         transform: translateY(-3px);
         box-shadow: 0 3rem 4rem rgba(0, 0, 0, 0.5); }
@@ -159,12 +169,18 @@ body {
   height: 5rem;
   margin-bottom: 1rem; }
 
-/* Default: #4D38D1
-Hover: #3216A8
-Icon background: #F1F0FF
-Primary text: #0D0C45 (deep navy)
-Hover text: #3216A8 (dark purple)
-Secondary text, if needed: #70749F */
+.container-body-2 {
+  padding: 2rem;
+  position: relative;
+  text-align: center; }
+
+.container-convert {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+  min-height: 20rem; }
+
 @media (max-width: 500px) {
   html {
     font-size: 45%; }
@@ -173,3 +189,10 @@ Secondary text, if needed: #70749F */
   .container-body-blocks {
     display: flex;
     flex-direction: column; } }
+
+/* Default: #4D38D1
+Hover: #3216A8
+Icon background: #F1F0FF
+Primary text: #0D0C45 (deep navy)
+Hover text: #3216A8 (dark purple)
+Secondary text, if needed: #70749F */
