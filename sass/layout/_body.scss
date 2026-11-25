@@ -162,6 +162,10 @@
   .container {
     margin: 0 auto;
   }
+  .container-convert {
+    display: flex;
+    flex-direction: column;
+  }
   .container-body-blocks {
     display: flex;
     flex-direction: column;
