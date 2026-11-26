@@ -166,6 +166,8 @@ body {
   min-height: 20rem; }
   .container-convert-text {
     font-size: 1.6rem; }
+  .container-convert-to, .container-convert-from {
+    margin-bottom: 6rem; }
   .container-convert-main {
     margin: 0 auto;
     width: 70%;
@@ -183,6 +185,23 @@ body {
       fill: #4d38d1;
       background-color: #dbd6fd;
       border-radius: 50%; }
+    .container-convert-main-btn {
+      font-size: 2rem;
+      font-weight: 600;
+      width: 100%;
+      border-radius: 1rem;
+      border: none;
+      background: #4d38d1;
+      padding: 1.5rem 5rem;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      cursor: pointer; }
+      .container-convert-main-btn-icon {
+        width: 3rem;
+        height: 3rem; }
   .container-convert-input {
     font-weight: 500;
     height: 5rem;
@@ -231,25 +250,56 @@ body {
   height: 5rem;
   margin-bottom: 1rem; }
 
+.div-container-btn {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  align-items: center; }
+
 @media (max-width: 500px) {
   html {
     font-size: 45%; }
-  .container {
-    margin: 0 auto; }
-  .container-convert {
-    display: flex;
-    flex-direction: column; }
+  .container-body {
+    padding: 2rem; }
+  .container-body-header-text {
+    font-size: 4.5rem; }
+  .container-body-header-slogan {
+    font-size: 1.6rem;
+    margin-bottom: 4rem; }
   .container-body-blocks {
-    display: flex;
-    flex-direction: column; }
-  .container-convert-dropdown {
-    width: 50%; } }
+    grid-template-columns: 1fr; }
+  .container-convert {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2rem; }
+    .container-convert-from, .container-convert-to {
+      margin-bottom: 1rem; }
+    .container-convert-main {
+      width: 100%; }
+    .container-convert-input {
+      width: 100%; }
+    .container-convert-main-icon {
+      position: static;
+      transform: none;
+      margin: 1rem auto; }
+    .container-convert-main-btn {
+      width: auto;
+      padding: 1.5rem 4rem; } }
 
 @media (max-width: 700px) {
   html {
     font-size: 55%; }
-  .container-convert-dropdown {
-    width: 50%; } }
+  .container-body {
+    padding: 3rem; }
+  .container-body-blocks {
+    grid-template-columns: repeat(2, 1fr); }
+  .container-convert {
+    column-gap: 9rem;
+    padding: 2rem; }
+    .container-convert-main {
+      width: 100%; }
+    .container-convert-input {
+      width: 100%; } }
 
 /* Default: #4D38D1
 Hover: #3216A8

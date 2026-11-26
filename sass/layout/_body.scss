@@ -84,6 +84,10 @@
   &-text {
     font-size: 1.6rem;
   }
+  &-to,
+  &-from {
+    margin-bottom: 6rem;
+  }
   &-main {
     margin: 0 auto;
     width: 70%;
@@ -101,6 +105,25 @@
       fill: #4d38d1;
       background-color: #dbd6fd;
       border-radius: 50%;
+    }
+    &-btn {
+      font-size: 2rem;
+      font-weight: 600;
+      width: 100%;
+      border-radius: 1rem;
+      border: none;
+      background: #4d38d1;
+      padding: 1.5rem 5rem;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      cursor: pointer;
+      &-icon {
+        width: 3rem;
+        height: 3rem;
+      }
     }
   }
   &-input {
@@ -155,33 +178,76 @@
   height: 5rem;
   margin-bottom: 1rem;
 }
+.div-container-btn {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 @media (max-width: 500px) {
   html {
     font-size: 45%;
   }
-  .container {
-    margin: 0 auto;
+  .container-body {
+    padding: 2rem;
   }
-  .container-convert {
-    display: flex;
-    flex-direction: column;
+  .container-body-header-text {
+    font-size: 4.5rem;
+  }
+  .container-body-header-slogan {
+    font-size: 1.6rem;
+    margin-bottom: 4rem;
   }
   .container-body-blocks {
-    display: flex;
-    flex-direction: column;
+    grid-template-columns: 1fr;
   }
-  .container-convert-dropdown {
-    width: 50%;
+  .container-convert {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2rem;
+    &-from,
+    &-to {
+      margin-bottom: 1rem;
+    }
+    &-main {
+      width: 100%;
+    }
+    &-input {
+      width: 100%;
+    }
+    &-main-icon {
+      position: static;
+      transform: none;
+      margin: 1rem auto;
+    }
+    &-main-btn {
+      width: auto;
+      padding: 1.5rem 4rem;
+    }
   }
 }
 @media (max-width: 700px) {
   html {
     font-size: 55%;
   }
-  .container-convert-dropdown {
-    width: 50%;
+  .container-body {
+    padding: 3rem;
+  }
+  .container-body-blocks {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .container-convert {
+    column-gap: 9rem;
+    padding: 2rem;
+    &-main {
+      width: 100%;
+    }
+    &-input {
+      width: 100%;
+    }
   }
 }
+
 /* Default: #4D38D1
 Hover: #3216A8
 Icon background: #F1F0FF
