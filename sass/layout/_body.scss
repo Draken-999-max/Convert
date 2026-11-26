@@ -199,7 +199,8 @@
     margin-bottom: 4rem;
   }
   .container-body-blocks {
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
   }
   .container-convert {
     grid-template-columns: 1fr;
@@ -209,6 +210,9 @@
     &-to {
       margin-bottom: 1rem;
     }
+    &-to {
+      margin-top: 5rem;
+    }
     &-main {
       width: 100%;
     }
@@ -216,14 +220,23 @@
       width: 100%;
     }
     &-main-icon {
-      position: static;
-      transform: none;
+      position: absolute;
+      top: 40%;
       margin: 1rem auto;
     }
     &-main-btn {
       width: auto;
       padding: 1.5rem 4rem;
     }
+  }
+  .header-logo-main {
+    height: 2rem;
+  }
+  .header-logo {
+    gap: 0.3rem;
+  }
+  .header-logo-text {
+    font-size: 1.3rem;
   }
 }
 @media (max-width: 700px) {
