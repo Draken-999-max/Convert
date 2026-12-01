@@ -265,7 +265,7 @@ body {
 
 @media (max-width: 500px) {
   html {
-    font-size: 45%; }
+    font-size: 40%; }
   .container-body {
     padding: 2rem; }
   .container-body-header-text {
@@ -275,7 +275,10 @@ body {
     margin-bottom: 4rem; }
   .container-body-blocks {
     display: flex;
-    flex-direction: column; }
+    flex-direction: column;
+    padding: 0; }
+  .container-body-blocks-main-1 {
+    padding: 2rem; }
   .container-convert {
     grid-template-columns: 1fr;
     gap: 2rem;
