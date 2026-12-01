@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Convert | unit converterthat</title>
+    <title>Convert | unit converter</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
@@ -111,8 +111,10 @@
             </div>
             <div class="container-convert-main">
               <input type="number" class="container-convert-input" />
-              <div class="container-convert-dropdown">
-                <select>
+              <div
+                class="container-convert-dropdown container-convert-from-dropdown"
+              >
+                <select class="from-select">
                   <option>Meter (m)</option>
                   <option>Kilometer (km)</option>
                   <option>Centimeter (cm)</option>
@@ -131,8 +133,10 @@
                 value="3.28084"
                 readonly
               />
-              <div class="container-convert-dropdown">
-                <select>
+              <div
+                class="container-convert-dropdown container-convert-to-dropdown"
+              >
+                <select class="to-select">
                   <option>Feet (ft)</option>
                   <option>Meters (m)</option>
                   <option>Kilometers (km)</option>
@@ -180,4 +184,5 @@
       </div>
     </div>
   </body>
+  <script src="script.js"></script>
 </html>
