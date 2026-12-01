@@ -214,7 +214,7 @@
   .container-convert {
     grid-template-columns: 1fr;
     gap: 2rem;
-    padding: 2rem;
+    padding: 1rem;
     &-from,
     &-to {
       margin-bottom: 1rem;
@@ -252,8 +252,11 @@
   html {
     font-size: 55%;
   }
+  .container {
+    margin: 0;
+  }
   .container-body {
-    padding: 3rem;
+    padding: 2rem;
   }
   .container-body-blocks {
     grid-template-columns: repeat(2, 1fr);
