@@ -112,7 +112,7 @@ body {
     .container-body-first-2 {
       background-color: #dbd6fd;
       padding: 0.7rem 2rem;
-      margin-bottom: 0;
+      margin-bottom: 3rem;
       font-size: 1.4rem; }
   .container-body-header-text {
     font-size: 6rem;
@@ -120,7 +120,7 @@ body {
     margin-bottom: 0.5rem; }
     .container-body-header-text-2 {
       font-size: 5rem;
-      margin-bottom: 0.9rem; }
+      margin-bottom: 1.7rem; }
   .container-body-header-slogan {
     text-transform: capitalize;
     font-size: 1.8rem;
@@ -192,12 +192,13 @@ body {
       border-radius: 1rem;
       border: none;
       background: #4d38d1;
-      padding: 1.5rem 5rem;
+      padding: 1.5rem;
       color: white;
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 1rem;
+      width: 100%;
       cursor: pointer;
       transition: all 0.2s; }
       .container-convert-main-btn:hover {
@@ -263,6 +264,10 @@ body {
   justify-content: center;
   align-items: center; }
 
+.black {
+  background: black;
+  color: white; }
+
 @media (max-width: 500px) {
   html {
     font-size: 40%; }
@@ -296,8 +301,7 @@ body {
       top: 40%;
       margin: 1rem auto; }
     .container-convert-main-btn {
-      width: auto;
-      padding: 1.5rem 4rem; }
+      width: 100%; }
   .header-logo-main {
     height: 2rem; }
   .header-logo {
@@ -321,6 +325,12 @@ body {
       width: 100%; }
     .container-convert-input {
       width: 100%; } }
+
+.header-back-btn {
+  position: absolute;
+  top: 8rem;
+  left: 2rem;
+  z-index: 1000; }
 
 /* Default: #4D38D1
 Hover: #3216A8

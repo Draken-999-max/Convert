@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Convert | unit converter</title>
+    <title>Convert | Weight Converter</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
@@ -12,7 +12,6 @@
         <div class="header-logo">
           <svg
             class="header-logo-main"
-            xmlns="http://www.w3.org/2000/svg"
             width="24"
             height="24"
             viewBox="0 0 24 24"
@@ -21,7 +20,6 @@
             stroke-width="2"
             stroke-linecap="round"
             stroke-linejoin="round"
-            class="lucide lucide-rotate-3-d preview-icon"
           >
             <path d="m15.194 13.707 3.814 1.86-1.86 3.814" />
             <path d="M16.47214 7.52786 A 5 10 0 1 0 13 21.79796" />
@@ -29,10 +27,10 @@
           </svg>
           <h1 class="header-logo-text">CONVERT</h1>
         </div>
+
         <div class="header-help">
           <svg
             class="header-help-main"
-            xmlns="http://www.w3.org/2000/svg"
             width="24"
             height="24"
             viewBox="0 0 24 24"
@@ -41,7 +39,6 @@
             stroke-width="2"
             stroke-linecap="round"
             stroke-linejoin="round"
-            class="lucide lucide-circle-question-mark preview-icon"
           >
             <circle cx="12" cy="12" r="10" />
             <path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" />
@@ -49,10 +46,10 @@
           </svg>
           <div class="header-help-text">Help</div>
         </div>
+
         <div class="header-light-dark-mode">
           <svg
             class="header-light-mode icon active"
-            xmlns="http://www.w3.org/2000/svg"
             width="24"
             height="24"
             viewBox="0 0 24 24"
@@ -61,7 +58,6 @@
             stroke-width="2"
             stroke-linecap="round"
             stroke-linejoin="round"
-            class="lucide lucide-sun preview-icon"
           >
             <circle cx="12" cy="12" r="4" />
             <path d="M12 2v2" />
@@ -73,9 +69,9 @@
             <path d="m6.34 17.66-1.41 1.41" />
             <path d="m19.07 4.93-1.41 1.41" />
           </svg>
+
           <svg
             class="header-dark-mode icon"
-            xmlns="http://www.w3.org/2000/svg"
             width="24"
             height="24"
             viewBox="0 0 24 24"
@@ -84,7 +80,6 @@
             stroke-width="2"
             stroke-linecap="round"
             stroke-linejoin="round"
-            class="lucide lucide-moon preview-icon"
           >
             <path
               d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
@@ -92,64 +87,94 @@
           </svg>
         </div>
       </div>
+
+      <a
+        class="header-back-btn"
+        href="#"
+        onclick="
+          window.location.href = 'index.html';
+          return false;
+        "
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m12 19-7-7 7-7"></path>
+          <path d="M19 12H5"></path>
+        </svg>
+      </a>
+
       <div class="container-body-2">
         <div class="container-body-first container-body-first-2">
-          Length Converter
+          Weight Converter
         </div>
+
         <div class="container-body-header container-body-header-2">
           <h1 class="container-body-header-text container-body-header-text-2">
-            Convert Length
+            Convert Weight
           </h1>
           <p class="container-body-header-slogan">
-            Convert Between Different Units of Lengths effortlessly
+            Convert Between Different Units of Weight effortlessly
           </p>
         </div>
+
         <div class="container-convert container-body-blocks-main">
           <section class="container-convert-from">
             <div class="container-convert-text container-body-first">
               <span class="dot"></span>From
             </div>
+
             <div class="container-convert-main">
               <input type="number" class="container-convert-input" />
+
               <div
                 class="container-convert-dropdown container-convert-from-dropdown"
               >
                 <select class="from-select">
-                  <option>Meters (m)</option>
-                  <option>Kilometer (km)</option>
-                  <option>Centimeter (cm)</option>
+                  <option value="Milligrams">Milligrams (mg)</option>
+                  <option value="Grams">Grams (g)</option>
+                  <option value="Kilograms">Kilograms (kg)</option>
+                  <option value="MetricTons">Metric tons (t)</option>
+                  <option value="Ounces">Ounces (oz)</option>
+                  <option value="Pounds">Pounds (lb)</option>
                 </select>
               </div>
             </div>
           </section>
+
           <section class="container-convert-to">
             <div class="container-convert-text container-body-first">
               <span class="dot"></span>To
             </div>
+
             <div class="container-convert-main">
-              <input
-                type="number"
-                class="container-convert-input"
-                value="3.28084"
-                readonly
-              />
+              <input type="number" class="container-convert-input" readonly />
+
               <div
                 class="container-convert-dropdown container-convert-to-dropdown"
               >
                 <select class="to-select">
-                  <option>Feet (ft)</option>
-                  <option>Meters (m)</option>
-                  <option>Kilometers (km)</option>
-                  <option>Centimeters (cm)</option>
-                  <option>Millimeters (mm)</option>
-                  <option>Miles (mi)</option>
+                  <option value="Kilograms">Kilograms (kg)</option>
+                  <option value="Milligrams">Milligrams (mg)</option>
+                  <option value="Grams">Grams (g)</option>
+                  <option value="MetricTons">Metric tons (t)</option>
+                  <option value="Ounces">Ounces (oz)</option>
+                  <option value="Pounds">Pounds (lb)</option>
                 </select>
               </div>
             </div>
           </section>
+
           <svg
             class="container-convert-main-icon"
-            xmlns="http://www.w3.org/2000/svg"
             width="40"
             height="40"
             fill="#000000"
@@ -159,11 +184,11 @@
               d="M216.49,184.49l-32,32a12,12,0,0,1-17-17L179,188H48a12,12,0,0,1,0-24H179l-11.52-11.51a12,12,0,0,1,17-17l32,32A12,12,0,0,1,216.49,184.49Zm-145-64a12,12,0,0,0,17-17L77,92H208a12,12,0,0,0,0-24H77L88.49,56.49a12,12,0,0,0-17-17l-32,32a12,12,0,0,0,0,17Z"
             ></path>
           </svg>
+
           <div class="div-container-btn">
             <button class="btn container-convert-main-btn">
               <svg
                 class="container-convert-main-btn-icon"
-                xmlns="http://www.w3.org/2000/svg"
                 width="24"
                 height="24"
                 viewBox="0 0 24 24"
@@ -173,9 +198,9 @@
                 stroke-linecap="round"
                 stroke-linejoin="round"
               >
-                <path d="m15.194 13.707 3.814 1.86-1.86 3.814" />
-                <path d="M16.47214 7.52786 A 5 10 0 1 0 13 21.79796" />
-                <path d="M21.79796 11 A 10 5 0 1 0 19 15.57071" />
+                <path d="m15.194 13.707 3.814 1.86-1.86 3.814"></path>
+                <path d="M16.47214 7.52786 A 5 10 0 1 0 13 21.79796"></path>
+                <path d="M21.79796 11 A 10 5 0 1 0 19 15.57071"></path>
               </svg>
               Convert
             </button>
@@ -184,5 +209,5 @@
       </div>
     </div>
   </body>
-  <script src="script.js"></script>
+  <script src="js/weight.js"></script>
 </html>

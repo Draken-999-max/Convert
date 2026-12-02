@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Convert | Temperature Converter</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="header-logo">
+          <svg
+            class="header-logo-main"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m15.194 13.707 3.814 1.86-1.86 3.814" />
+            <path d="M16.47214 7.52786 A 5 10 0 1 0 13 21.79796" />
+            <path d="M21.79796 11 A 10 5 0 1 0 19 15.57071" />
+          </svg>
+          <h1 class="header-logo-text">CONVERT</h1>
+        </div>
+
+        <div class="header-help">
+          <svg
+            class="header-help-main"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" />
+            <path d="M12 17h.01" />
+          </svg>
+          <div class="header-help-text">Help</div>
+        </div>
+
+        <div class="header-light-dark-mode">
+          <svg
+            class="header-light-mode icon active"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+
+          <svg
+            class="header-dark-mode icon"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+            />
+          </svg>
+        </div>
+      </div>
+      <a
+        class="header-back-btn"
+        href="#"
+        onclick="
+          window.location.href = 'index.html';
+          return false;
+        "
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m12 19-7-7 7-7"></path>
+          <path d="M19 12H5"></path>
+        </svg>
+      </a>
+      <div class="container-body-2">
+        <div class="container-body-first container-body-first-2">
+          Temperature Converter
+        </div>
+
+        <div class="container-body-header container-body-header-2">
+          <h1 class="container-body-header-text container-body-header-text-2">
+            Convert Temperature
+          </h1>
+          <p class="container-body-header-slogan">
+            Convert Between Different Units of Temperature effortlessly
+          </p>
+        </div>
+
+        <div class="container-convert container-body-blocks-main">
+          <section class="container-convert-from">
+            <div class="container-convert-text container-body-first">
+              <span class="dot"></span>From
+            </div>
+
+            <div class="container-convert-main">
+              <input type="number" class="container-convert-input" />
+
+              <div
+                class="container-convert-dropdown container-convert-from-dropdown"
+              >
+                <select class="from-select">
+                  <option value="Celsius">Celsius (°C)</option>
+                  <option value="Fahrenheit">Fahrenheit (°F)</option>
+                  <option value="Kelvin">Kelvin (K)</option>
+                </select>
+              </div>
+            </div>
+          </section>
+
+          <section class="container-convert-to">
+            <div class="container-convert-text container-body-first">
+              <span class="dot"></span>To
+            </div>
+
+            <div class="container-convert-main">
+              <input type="number" class="container-convert-input" readonly />
+
+              <div
+                class="container-convert-dropdown container-convert-to-dropdown"
+              >
+                <select class="to-select">
+                  <option value="Fahrenheit">Fahrenheit (°F)</option>
+                  <option value="Celsius">Celsius (°C)</option>
+                  <option value="Kelvin">Kelvin (K)</option>
+                </select>
+              </div>
+            </div>
+          </section>
+
+          <svg
+            class="container-convert-main-icon"
+            width="40"
+            height="40"
+            fill="#000000"
+            viewBox="0 0 256 256"
+          >
+            <path
+              d="M216.49,184.49l-32,32a12,12,0,0,1-17-17L179,188H48a12,12,0,0,1,0-24H179l-11.52-11.51a12,12,0,0,1,17-17l32,32A12,12,0,0,1,216.49,184.49Zm-145-64a12,12,0,0,0,17-17L77,92H208a12,12,0,0,0,0-24H77L88.49,56.49a12,12,0,0,0-17-17l-32,32a12,12,0,0,0,0,17Z"
+            ></path>
+          </svg>
+
+          <div class="div-container-btn">
+            <button class="btn container-convert-main-btn">
+              <svg
+                class="container-convert-main-btn-icon"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m15.194 13.707 3.814 1.86-1.86 3.814" />
+                <path d="M16.47214 7.52786 A 5 10 0 1 0 13 21.79796" />
+                <path d="M21.79796 11 A 10 5 0 1 0 19 15.57071" />
+              </svg>
+              Convert
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="js/temp.js"></script>
+</html>

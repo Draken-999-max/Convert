@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Convert | unit converter</title>
+    <title>Convert | Unit Converter</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
@@ -21,7 +21,6 @@
             stroke-width="2"
             stroke-linecap="round"
             stroke-linejoin="round"
-            class="lucide lucide-rotate-3-d preview-icon"
           >
             <path d="m15.194 13.707 3.814 1.86-1.86 3.814" />
             <path d="M16.47214 7.52786 A 5 10 0 1 0 13 21.79796" />
@@ -29,6 +28,7 @@
           </svg>
           <h1 class="header-logo-text">CONVERT</h1>
         </div>
+
         <div class="header-help">
           <svg
             class="header-help-main"
@@ -41,7 +41,6 @@
             stroke-width="2"
             stroke-linecap="round"
             stroke-linejoin="round"
-            class="lucide lucide-circle-question-mark preview-icon"
           >
             <circle cx="12" cy="12" r="10" />
             <path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" />
@@ -49,6 +48,7 @@
           </svg>
           <div class="header-help-text">Help</div>
         </div>
+
         <div class="header-light-dark-mode">
           <svg
             class="header-light-mode icon active"
@@ -61,7 +61,6 @@
             stroke-width="2"
             stroke-linecap="round"
             stroke-linejoin="round"
-            class="lucide lucide-sun preview-icon"
           >
             <circle cx="12" cy="12" r="4" />
             <path d="M12 2v2" />
@@ -73,6 +72,7 @@
             <path d="m6.34 17.66-1.41 1.41" />
             <path d="m19.07 4.93-1.41 1.41" />
           </svg>
+
           <svg
             class="header-dark-mode icon"
             xmlns="http://www.w3.org/2000/svg"
@@ -84,7 +84,6 @@
             stroke-width="2"
             stroke-linecap="round"
             stroke-linejoin="round"
-            class="lucide lucide-moon preview-icon"
           >
             <path
               d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
@@ -92,10 +91,12 @@
           </svg>
         </div>
       </div>
+
       <div class="container-body">
         <div class="container-body-first container-body-first-1">
           <span class="dot"></span>MEASUREMENT MADE SIMPLE.
         </div>
+
         <div class="container-body-header">
           <h1 class="container-body-header-text">
             Unit <span class="purple">Converter</span>
@@ -104,9 +105,10 @@
             a simpler way to convert measurements
           </p>
         </div>
+
         <div class="container-body-blocks">
           <a
-            href="converter.html"
+            href="length.html"
             class="container-body-blocks-main container-body-blocks-main-1"
           >
             <svg
@@ -120,7 +122,6 @@
               stroke-width="2"
               stroke-linecap="round"
               stroke-linejoin="round"
-              class="lucide lucide-ruler-dimension-line preview-icon"
             >
               <path d="M10 15v-3" />
               <path d="M14 15v-3" />
@@ -133,7 +134,11 @@
             </svg>
             <div class="container-body-blocks-text">Length</div>
           </a>
-          <div class="container-body-blocks-main container-body-blocks-main-1">
+
+          <a
+            href="speed.html"
+            class="container-body-blocks-main container-body-blocks-main-1"
+          >
             <svg
               class="body-icon"
               xmlns="http://www.w3.org/2000/svg"
@@ -145,14 +150,17 @@
               stroke-width="2"
               stroke-linecap="round"
               stroke-linejoin="round"
-              class="lucide lucide-gauge preview-icon"
             >
               <path d="m12 14 4-4" />
               <path d="M3.34 19a10 10 0 1 1 17.32 0" />
             </svg>
             <div class="container-body-blocks-text">Speed</div>
-          </div>
-          <div class="container-body-blocks-main container-body-blocks-main-1">
+          </a>
+
+          <a
+            href="temp.html"
+            class="container-body-blocks-main container-body-blocks-main-1"
+          >
             <svg
               class="body-icon"
               xmlns="http://www.w3.org/2000/svg"
@@ -164,13 +172,16 @@
               stroke-width="2"
               stroke-linecap="round"
               stroke-linejoin="round"
-              class="lucide lucide-thermometer preview-icon"
             >
               <path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z" />
             </svg>
             <div class="container-body-blocks-text">Temperature</div>
-          </div>
-          <div class="container-body-blocks-main container-body-blocks-main-1">
+          </a>
+
+          <a
+            href="volume.html"
+            class="container-body-blocks-main container-body-blocks-main-1"
+          >
             <svg
               class="body-icon"
               xmlns="http://www.w3.org/2000/svg"
@@ -182,7 +193,6 @@
               stroke-width="2"
               stroke-linecap="round"
               stroke-linejoin="round"
-              class="lucide lucide-flask-conical preview-icon"
             >
               <path
                 d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"
@@ -191,8 +201,12 @@
               <path d="M8.5 2h7" />
             </svg>
             <div class="container-body-blocks-text">Volume</div>
-          </div>
-          <div class="container-body-blocks-main container-body-blocks-main-1">
+          </a>
+
+          <a
+            href="weight.html"
+            class="container-body-blocks-main container-body-blocks-main-1"
+          >
             <svg
               class="body-icon"
               xmlns="http://www.w3.org/2000/svg"
@@ -204,7 +218,6 @@
               stroke-width="2"
               stroke-linecap="round"
               stroke-linejoin="round"
-              class="lucide lucide-scale preview-icon"
             >
               <path d="M12 3v18" />
               <path d="m19 8 3 8a5 5 0 0 1-6 0zV7" />
@@ -213,8 +226,12 @@
               <path d="M7 21h10" />
             </svg>
             <div class="container-body-blocks-text">Weight</div>
-          </div>
-          <div class="container-body-blocks-main container-body-blocks-main-1">
+          </a>
+
+          <a
+            href="data.html"
+            class="container-body-blocks-main container-body-blocks-main-1"
+          >
             <svg
               class="body-icon"
               xmlns="http://www.w3.org/2000/svg"
@@ -226,7 +243,6 @@
               stroke-width="2"
               stroke-linecap="round"
               stroke-linejoin="round"
-              class="lucide lucide-database-backup preview-icon"
             >
               <ellipse cx="12" cy="5" rx="9" ry="3" />
               <path d="M3 12a9 3 0 0 0 5 2.69" />
@@ -238,7 +254,7 @@
               />
             </svg>
             <div class="container-body-blocks-text">Data</div>
-          </div>
+          </a>
         </div>
       </div>
     </div>
