@@ -338,3 +338,67 @@ Icon background: #F1F0FF
 Primary text: #0D0C45 (deep navy)
 Hover text: #3216A8 (dark purple)
 Secondary text, if needed: #70749F */
+.dark-theme {
+  background-image: radial-gradient(circle at top right, #24104f, #08070f 45%);
+  background-color: #08070f;
+  color: #ffffff; }
+  .dark-theme .container {
+    background-color: #08070f; }
+  .dark-theme .header {
+    background-color: #090812;
+    border-bottom-color: #30244b; }
+  .dark-theme .header-logo-text {
+    color: #ffffff; }
+  .dark-theme .header-help-text {
+    color: #c4bfd8; }
+  .dark-theme .header-light-dark-mode {
+    background-color: #21183a; }
+  .dark-theme .container-body-header-text {
+    color: #ffffff; }
+  .dark-theme .container-body-header-slogan {
+    color: #aaa4c5; }
+  .dark-theme .container-body-blocks-main {
+    background-color: #100d1c;
+    border: 1px solid #4930a0;
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.3); }
+  .dark-theme .container-body-blocks-text {
+    color: #ffffff; }
+  .dark-theme .body-icon {
+    color: #8952ff; }
+  .dark-theme .container-convert {
+    background-color: #100d1c; }
+  .dark-theme .container-convert-text {
+    color: #ffffff; }
+  .dark-theme .container-convert-input {
+    background-color: #171326;
+    color: #ffffff;
+    border-color: #4930a0; }
+  .dark-theme .container-convert-dropdown select {
+    background-color: #21183a;
+    color: #ffffff;
+    border-color: #4930a0; }
+  .dark-theme .container-body-first-1,
+  .dark-theme .container-body-first-2 {
+    background-color: #21183a;
+    color: #c5a9ff; }
+  .dark-theme .container-body-2 {
+    background-color: #08070f; }
+  .dark-theme container-body-header-text-2 {
+    color: #ffffff; }
+  .dark-theme .container-body-first-2 {
+    background-color: #21183a;
+    color: #c5a9ff; }
+  .dark-theme .container-convert {
+    background-color: #100d1c;
+    border: 1px solid #30244b;
+    border-radius: 1.5rem; }
+  .dark-theme .container-convert-text {
+    color: #ffffff; }
+  .dark-theme .container-convert-main-icon {
+    background-color: #21183a;
+    fill: #8952ff; }
+  .dark-theme .container-convert-main-btn {
+    background-color: #6938df;
+    color: #ffffff; }
+  .dark-theme .header-back-btn {
+    color: #ffffff; }

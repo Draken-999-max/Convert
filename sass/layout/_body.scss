@@ -293,3 +293,112 @@ Icon background: #F1F0FF
 Primary text: #0D0C45 (deep navy)
 Hover text: #3216A8 (dark purple)
 Secondary text, if needed: #70749F */
+.dark-theme {
+  background-image: radial-gradient(circle at top right, #24104f, #08070f 45%);
+  background-color: #08070f;
+  color: #ffffff;
+
+  .container {
+    background-color: #08070f;
+  }
+
+  .header {
+    background-color: #090812;
+    border-bottom-color: #30244b;
+  }
+
+  .header-logo-text {
+    color: #ffffff;
+  }
+
+  .header-help-text {
+    color: #c4bfd8;
+  }
+
+  .header-light-dark-mode {
+    background-color: #21183a;
+  }
+
+  .container-body-header-text {
+    color: #ffffff;
+  }
+
+  .container-body-header-slogan {
+    color: #aaa4c5;
+  }
+
+  .container-body-blocks-main {
+    background-color: #100d1c;
+    border: 1px solid #4930a0;
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.3);
+  }
+
+  .container-body-blocks-text {
+    color: #ffffff;
+  }
+
+  .body-icon {
+    color: #8952ff;
+  }
+
+  .container-convert {
+    background-color: #100d1c;
+  }
+
+  .container-convert-text {
+    color: #ffffff;
+  }
+
+  .container-convert-input {
+    background-color: #171326;
+    color: #ffffff;
+    border-color: #4930a0;
+  }
+
+  .container-convert-dropdown select {
+    background-color: #21183a;
+    color: #ffffff;
+    border-color: #4930a0;
+  }
+
+  .container-body-first-1,
+  .container-body-first-2 {
+    background-color: #21183a;
+    color: #c5a9ff;
+  }
+  .container-body-2 {
+    background-color: #08070f;
+  }
+  container-body-header-text-2 {
+    color: #ffffff;
+  }
+
+  .container-body-first-2 {
+    background-color: #21183a;
+    color: #c5a9ff;
+  }
+
+  .container-convert {
+    background-color: #100d1c;
+    border: 1px solid #30244b;
+    border-radius: 1.5rem;
+  }
+
+  .container-convert-text {
+    color: #ffffff;
+  }
+
+  .container-convert-main-icon {
+    background-color: #21183a;
+    fill: #8952ff;
+  }
+
+  .container-convert-main-btn {
+    background-color: #6938df;
+    color: #ffffff;
+  }
+
+  .header-back-btn {
+    color: #ffffff;
+  }
+}
