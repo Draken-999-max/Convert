@@ -31,15 +31,15 @@ Data Conversion: converts between differeny units of Digital Storage
 # Screenshots
 
 ![Homepage](screenshots/homepage.png)
-![Length Converter](screenshots/length.png)
+![Length Converter](screenshots/Length.png)
 ![Temperature Converter](screenshots/Temp.png)
 
 # Getting Started
 
 To run CONVERT locally:
 Clone this repository:
-
 [git](https://github.com/Draken-999-max/Convert)
+
 Open the project folder in Visual Studio Code.
 Open "index.html" in your browser.
 You can also use Live-server
