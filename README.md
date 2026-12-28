@@ -30,7 +30,7 @@ Data Conversion: converts between differeny units of Digital Storage
 
 # Screenshots
 
-![Homepage](screenshots/homepage.png)
+![Homepage](screenshots/Homepage.png)
 ![Length Converter](screenshots/Length.png)
 ![Temperature Converter](screenshots/Temp.png)
 
