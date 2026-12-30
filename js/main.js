@@ -21,3 +21,4 @@ darkMode.addEventListener("click", function () {
 lightMode.addEventListener("click", function () {
   setDarkMode(false);
 });
+document.querySelector();
